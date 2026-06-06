@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>P.Vedendra Vardhan — ECE | IIST | ISRO Intern</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Rajdhani:wght@300;400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- CANVAS BACKGROUND -->
+<canvas id="starfield"></canvas>
+
+<!-- SCANLINE OVERLAY -->
+<div class="scanlines"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <span class="logo-bracket">[</span>
+    <span class="logo-text">VV</span>
+    <span class="logo-bracket">]</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#hero" data-label="00">HOME</a></li>
+    <li><a href="#about" data-label="01">ABOUT</a></li>
+    <li><a href="#experience" data-label="02">EXP</a></li>
+    <li><a href="#projects" data-label="03">PROJECTS</a></li>
+    <li><a href="#skills" data-label="04">SKILLS</a></li>
+    <li><a href="#contact" data-label="05">CONTACT</a></li>
+  </ul>
+  <div class="nav-status">
+    <span class="status-dot"></span>
+    <span class="status-text">SYSTEM ONLINE</span>
+  </div>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-hud hud-tl">
+    <span>LAT: 8.5241°N</span>
+    <span>LON: 76.9366°E</span>
+    <span>IIST · TRIVANDRUM</span>
+  </div>
+  <div class="hero-hud hud-tr">
+    <span id="clock">--:--:--</span>
+    <span>IST · UTC+5:30</span>
+    <span class="blink-text">● LIVE</span>
+  </div>
+  <div class="hero-hud hud-bl">
+    <span>MISSION: ACTIVE</span>
+    <span>PHASE: B.TECH ECE</span>
+    <span>CGPA: 8.58 / 10</span>
+  </div>
+  <div class="hero-hud hud-br">
+    <span>ISRO · URSC · HRCG</span>
+    <span>RELIABILITY ENG.</span>
+    <span>FTA · ETA · PRA</span>
+  </div>
+
+  <div class="hero-center">
+    <div class="hero-ring ring-1"></div>
+    <div class="hero-ring ring-2"></div>
+    <div class="hero-ring ring-3"></div>
+    <div class="hero-crosshair"></div>
+
+    <div class="hero-content">
+      <p class="hero-pre">INITIATING SEQUENCE · PERSONNEL FILE · 2024</p>
+      <h1 class="hero-name">
+        <span class="name-line">P.VEDENDRA</span>
+        <span class="name-line accent">VARDHAN</span>
+      </h1>
+      <div class="hero-tags">
+        <span class="tag">ECE · IIST</span>
+        <span class="tag">ISRO INTERN</span>
+        <span class="tag">DRONE SYSTEMS</span>
+        <span class="tag">EMBEDDED</span>
+      </div>
+      <p class="hero-sub">
+        Engineering at the intersection of space systems, autonomy, and embedded intelligence.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">VIEW MISSION LOG</a>
+        <a href="#contact" class="btn-secondary">ESTABLISH LINK</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <span>SCROLL</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-header">
+    <span class="section-num">01</span>
+    <h2 class="section-title">ABOUT</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-card glass">
+      <div class="card-corner tl"></div>
+      <div class="card-corner br"></div>
+      <div class="about-avatar-wrap">
+        <div class="avatar-ring"></div>
+        <img src="Photo.jpg" alt="Vedendra Vardhan" class="avatar-photo" />
+      </div>
+      <h3>Panchadi Vedendra Vardhan</h3>
+      <p class="about-title">B.Tech ECE · IIST · ISRO Intern</p>
+      <p class="about-desc">
+        A systems thinker passionate about spacecraft reliability, autonomous systems, and embedded engineering.
+        Currently interning at ISRO's URSC in the Human Rating and Certification Group — working on Fault Tree Analysis,
+        Event Tree Analysis, and Probabilistic Risk Assessment for space-grade systems.
+      </p>
+      <div class="about-stats">
+        
+        <div class="stat">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">PROJECTS</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">ISRO</span>
+          <span class="stat-label">INTERN</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-facts">
+      <div class="fact-item glass">
+        <div class="fact-icon">🛰️</div>
+        <div>
+          <h4>ISRO · URSC · HRCG</h4>
+          <p>Reliability Engineering — FTA, ETA, PRA using IBM ELM for space-grade systems</p>
+        </div>
+      </div>
+      <div class="fact-item glass">
+        <div class="fact-icon">🤖</div>
+        <div>
+          <h4> Drone Docking</h4>
+          <p>NVIDIA Jetson Nano + YOLO real-time detection at SSPACE Lab, IIST-ISRO (In Progress)</p>
+        </div>
+      </div>
+      <div class="fact-item glass">
+        <div class="fact-icon">♾️</div>
+        <div>
+          <h4>Vice Chief Coordinator</h4>
+          <p>Conscientia 2k26 — IIST's technical fest</p>
+        </div>
+      </div>
+      <div class="fact-item glass">
+        <div class="fact-icon">📡</div>
+        <div>
+          <h4>5G Core Network Testbed</h4>
+          <p>Configured UE/gNodeB simulators with Prometheus & Grafana monitoring</p>
+        </div>
+      </div>
+      <div class="fact-item glass">
+        <div class="fact-icon">🔬</div>
+        <div>
+          <h4>Biomimicry in Robotics Workshop</h4>
+          <p>Co-organized an inter-college workshop bridging nature and robotics</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE TIMELINE -->
+<section id="experience">
+  <div class="section-header">
+    <span class="section-num">02</span>
+    <h2 class="section-title">MISSION LOG</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-track"></div>
+
+    <div class="timeline-item left reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card glass">
+        <div class="card-corner tl"></div>
+        <span class="tl-date">2026 May,June </span>
+        <h3>ISRO Intern — URSC · HRCG</h3>
+        <p class="tl-org">Indian Space Research Organisation</p>
+        <p>Reliability Engineering for space-grade systems. Conducting Fault Tree Analysis (FTA), Event Tree Analysis (ETA), and Probabilistic Risk Assessment (PRA). Using IBM Engineering Lifecycle Management (ELM) platform.</p>
+        <div class="tl-tags">
+          <span>FTA</span><span>ETA</span><span>PRA</span><span>IBM ELM</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item right reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card glass">
+        <div class="card-corner tl"></div>
+        <span class="tl-date">2026 May-October </span>
+        <h3>Vice Chief Coordinator</h3>
+        <p class="tl-org">Conscientia 2k26 — IIST Tech Fest</p>
+        <p>Leading coordination for IIST's flagship technical festival. Managing cross-functional teams, events, logistics, and hospitality</p>
+        <div class="tl-tags">
+          <span>Leadership</span><span>Event Mgmt</span><span>Coordination</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item left reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card glass">
+        <div class="card-corner tl"></div>
+        <span class="tl-date">2025 - present</span>
+        <h3>Drone Docking </h3>
+        <p class="tl-org">SSPACE — IIST</p>
+        <p>Phase 1 completed: Real-time object detection on NVIDIA Jetson Nano, YOLO integration, Android IP Webcam wireless streaming. Next: Intel RealSense depth sensing + closed-loop docking control.</p>
+        <div class="tl-tags">
+          <span>YOLO</span><span>Jetson Nano</span><span>Computer Vision</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item right reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card glass">
+        <div class="card-corner tl"></div>
+        <span class="tl-date">2026</span>
+        <h3>Class Representative — ECE</h3>
+        <p class="tl-org">IIST, Trivandrum</p>
+        <p>Liaison between faculty and students for the ECE department. Coordinated academic schedules, feedback mechanisms, and departmental communications.</p>
+        <div class="tl-tags">
+          <span>Leadership</span><span>Communication</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item left reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card glass">
+        <div class="card-corner tl"></div>
+        <span class="tl-date">2024 · ADMISSION</span>
+        <h3>B.Tech ECE — IIST</h3>
+        <p class="tl-org">Indian Institute of Space Science and Technology</p>
+        <p>Qualified JEE Advanced. Pursuing Electronics and Communication Engineering with focus on embedded systems, FPGA design, and Control systems.</p>
+        <div class="tl-tags">
+          <span>JEE Advanced</span><span>ECE</span><span>IIST</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-header">
+    <span class="section-num">03</span>
+    <h2 class="section-title">PROJECTS</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="projects-grid">
+
+    <div class="project-card glass reveal featured">
+      <div class="card-corner tl"></div>
+      <div class="card-corner br"></div>
+      <div class="proj-badge">FLAGSHIP</div>
+      <div class="proj-icon">🚁</div>
+      <h3> Drone Docking </h3>
+      <p class="proj-org">SSPACE Lab · IIST</p>
+      <p>Real-time object detection pipeline on NVIDIA Jetson Nano using YOLO. Adapted Android IP Webcam for wireless streaming when Intel RealSense had driver issues. Phase 2: RealSense depth sensing + closed-loop docking control.</p>
+      <div class="proj-tech">
+        <span>NVIDIA Jetson Nano</span>
+        <span>YOLO</span>
+        <span>Python</span>
+        <span>OpenCV</span>
+        <span>RealSense</span>
+      </div>
+      <div class="proj-status">
+        <span class="status-active">● IN PROGRESS</span>
+      </div>
+    </div>
+
+    <div class="project-card glass reveal">
+      <div class="card-corner tl"></div>
+      <div class="proj-icon">🛜</div>
+      <h3>5G Core Network Testbed</h3>
+      <p class="proj-org">IIST</p>
+      <p>Installed and configured 5G core network with UE/gNodeB simulators. Implemented full-stack monitoring using Prometheus and Grafana dashboards.</p>
+      <div class="proj-tech">
+        <span>5G Core</span>
+        <span>Prometheus</span>
+        <span>Grafana</span>
+        <span>Linux</span>
+      </div>
+    </div>
+
+ 
+
+    <div class="project-card glass reveal">
+      <div class="card-corner tl"></div>
+      <div class="proj-icon">🎮</div>
+      <h3>FPGA Simon Game</h3>
+      <p class="proj-org">IIST · Digital Design</p>
+      <p>Designed a Finite State Machine (FSM) in Verilog implementing the classic Simon memory game. Synthesized and deployed on FPGA using Vivado toolchain.</p>
+      <div class="proj-tech">
+        <span>Verilog</span>
+        <span>FPGA</span>
+        <span>Vivado</span>
+        <span>FSM</span>
+      </div>
+    </div>
+
+    <div class="project-card glass reveal">
+      <div class="card-corner tl"></div>
+      <div class="proj-icon">🔊</div>
+      <h3>Laser Audio Transmission</h3>
+      <p class="proj-org">IIST · Photonics</p>
+      <p>Implemented optical audio transmission system using laser modulation. Studied signal conditioning, photodetector circuits, and audio recovery at the receiver end.</p>
+      <div class="proj-tech">
+        <span>Optics</span>
+        <span>Signal Processing</span>
+        <span>LTspice</span>
+      </div>
+    </div>
+
+    <div class="project-card glass reveal">
+      <div class="card-corner tl"></div>
+      <div class="proj-icon">⚡</div>
+      <h3>Notch Filter Design</h3>
+      <p class="proj-org">IIST · Analog Design</p>
+      <p>Designed and analyzed a frequency-selective notch filter for noise rejection. Full simulation in LTspice with frequency response characterization and component optimization.</p>
+      <div class="proj-tech">
+        <span>LTspice</span>
+        <span>Analog Design</span>
+        <span>Filter Theory</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-header">
+    <span class="section-num">04</span>
+    <h2 class="section-title">CAPABILITIES</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="skills-grid">
+
+    <div class="skill-cluster glass reveal">
+      <div class="card-corner tl"></div>
+      <h3 class="cluster-title">// PROGRAMMING</h3>
+      <div class="skill-bars">
+        <div class="skill-bar-item">
+          <span>C++</span>
+          <div class="bar"><div class="bar-fill" data-w="82"></div></div>
+          <span class="pct">82%</span>
+        </div>
+        <div class="skill-bar-item">
+          <span>Python</span>
+          <div class="bar"><div class="bar-fill" data-w="78"></div></div>
+          <span class="pct">78%</span>
+        </div>
+        <div class="skill-bar-item">
+          <span>Verilog</span>
+          <div class="bar"><div class="bar-fill" data-w="72"></div></div>
+          <span class="pct">72%</span>
+        </div>
+        <div class="skill-bar-item">
+          <span>HTML/CSS</span>
+          <div class="bar"><div class="bar-fill" data-w="70"></div></div>
+          <span class="pct">70%</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="skill-cluster glass reveal">
+      <div class="card-corner tl"></div>
+      <h3 class="cluster-title">// TOOLS & PLATFORMS</h3>
+      <div class="skill-pills">
+        <span>MATLAB</span>
+        <span>Simulink</span>
+        <span>Vivado</span>
+        <span>LTspice</span>
+      
+        <span>Prometheus</span>
+        <span>Grafana</span>
+        <span>IBM ELM</span>
+        <span>OpenCV</span>
+      </div>
+    </div>
+
+    <div class="skill-cluster glass reveal">
+      <div class="card-corner tl"></div>
+      <h3 class="cluster-title">// ENGINEERING DOMAINS</h3>
+      <div class="skill-pills accent">
+        <span>Reliability Engineering</span>
+        <span>FTA / ETA / PRA</span>
+        <span>FPGA Design</span>
+        <span>Embedded Systems</span>
+        <span>Computer Vision</span>
+        <span>5G Networks</span>
+      
+        <span>Control Systems</span>
+      </div>
+    </div>
+
+    <div class="skill-cluster glass reveal">
+      <div class="card-corner tl"></div>
+      <h3 class="cluster-title">// HARDWARE</h3>
+      <div class="skill-pills green">
+        <span>NVIDIA Jetson Nano</span>
+        <span>Intel RealSense</span>
+        <span>FPGA Boards</span>
+        <span>Arduino</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header">
+    <span class="section-num">05</span>
+    <h2 class="section-title">ESTABLISH LINK</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="contact-wrap">
+    <div class="contact-info glass reveal">
+      <div class="card-corner tl"></div>
+      <div class="card-corner br"></div>
+      <h3>OPEN FOR OPPORTUNITIES</h3>
+      <p>Research collaborations, internships, and technical projects in space systems, autonomous vehicles, and embedded engineering.</p>
+      <div class="contact-items">
+        <div class="contact-item">
+          <span class="ci-label">📩 EMAIL</span>
+          <a href="mailto:veda40839@gmail.com">veda40839@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="ci-label">📱 PHONE</span>
+          <a href="tel:+918317658835">+91 83176 58835</a>
+        </div>
+        <div class="contact-item">
+          <span class="ci-label">🔗 LINKEDIN</span>
+          <a href="https://linkedin.com/in/vedendra-vardhan-8248a8320" target="_blank">linkedin.com/in/vedendra-vardhan</a>
+        </div>
+        <div class="contact-item">
+          <span class="ci-label">📍 LOCATION</span>
+          <span>Trivandrum, Kerala · India</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form glass reveal">
+      <div class="card-corner tl"></div>
+      <h3>SEND TRANSMISSION</h3>
+      <div class="form-group">
+        <label>CALLSIGN</label>
+        <input type="text" placeholder="Your Name" id="f-name" />
+      </div>
+      <div class="form-group">
+        <label>FREQUENCY (EMAIL)</label>
+        <input type="email" placeholder="your@email.com" id="f-email" />
+      </div>
+      <div class="form-group">
+        <label>MESSAGE</label>
+        <textarea placeholder="Your message..." id="f-msg" rows="5"></textarea>
+      </div>
+      <button class="btn-primary" id="send-btn" onclick="sendMessage()">TRANSMIT MESSAGE</button>
+      <p id="form-status" class="form-status"></p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-logo">
+      <span class="logo-bracket">[</span>
+      <span class="logo-text">PVV</span>
+      <span class="logo-bracket">]</span>
+    </div>
+    <p>Panchadi Vedendra Vardhan · ECE · IIST · ISRO Intern</p>
+    <p class="footer-copy">© 2025 · Built with intention · Designed for the cosmos</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
