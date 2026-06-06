@@ -1,5 +1,5 @@
 /* ============================================================
-   VEDENDRA VARDHAN · AEROSPACE PORTFOLIO · script.js
+   VEDENDRA VARDHAN · PORTFOLIO · script.js
    ============================================================ */
 
 // ── CLOCK ──
